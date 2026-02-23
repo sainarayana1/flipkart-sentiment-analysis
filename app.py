@@ -1,4 +1,7 @@
-import streamlit as st
+import nltk
+nltk.download('stopwords')
+nltk.download('wordnet')
+nltk.download('omw-1.4')import streamlit as st
 import pickle
 import re
 import nltk
@@ -50,4 +53,5 @@ if st.button("🔍 Analyze Review"):
             st.error(f"### 😞 Negative Sentiment ({prob:.1%})")
             st.warning("**⚠️ Pain Point Detected:** This review suggests customer dissatisfaction. Consider investigating quality or logistics.")
     else:
+
         st.info("Please enter a review first.")
