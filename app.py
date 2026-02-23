@@ -1,6 +1,10 @@
 import nltk
 nltk.download('stopwords')
 nltk.download('wordnet')
+nltk.download('omw-1.4')
+import nltk
+nltk.download('stopwords')
+nltk.download('wordnet')
 nltk.download('omw-1.4')import streamlit as st
 import pickle
 import re
@@ -55,3 +59,4 @@ if st.button("🔍 Analyze Review"):
     else:
 
         st.info("Please enter a review first.")
+
